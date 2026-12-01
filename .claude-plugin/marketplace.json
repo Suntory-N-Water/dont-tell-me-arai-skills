@@ -1,0 +1,20 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
+  "name": "dont-tell-me-arai-skills",
+  "description": "ドントテルミー荒井さんの説明の型を使うスキルを配るマーケットプレイス",
+  "owner": {
+    "name": "Suntory-N-Water"
+  },
+  "plugins": [
+    {
+      "name": "dont-tell-me-arai-skills",
+      "description": "ドントテルミー荒井さん（大人の教養TV）の説明の型で、プレゼンや勉強会の発表原稿・説明文を書く",
+      "version": "0.1.0",
+      "author": {
+        "name": "Suntory-N-Water"
+      },
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
