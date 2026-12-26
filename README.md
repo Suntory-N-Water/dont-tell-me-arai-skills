@@ -32,3 +32,15 @@ claude plugin install dont-tell-me-arai-skills@dont-tell-me-arai-skills
 ## 使用方法
 
 「勉強会で10分話す原稿を、荒井さんっぽく書いて」「この説明文をわかりやすく書き直して」のように依頼すると、スキルが起動します。`/arai-setsumei`で直接起動することもできます。
+
+## 権利について
+
+このプラグインは非公式です。ファンが個人的に作成しており、大人の教養TVや荒井さんの許可や監修は受けていません。
+
+スキルには、話し方の例として動画内の発言を一部引用しています。発言の権利は、大人の教養TVなどの権利者にあります。引用元の動画は[sources.md](skills/arai-setsumei/assets/sources.md)にまとめています。
+
+大人の教養TVの運営者または荒井さん本人から削除や修正の依頼があった場合は、速やかに対応します。依頼は[GitHubのIssue](https://github.com/Suntory-N-Water/dont-tell-me-arai-skills/issues)で受け付けています。
+
+## ライセンス
+
+[MIT License](LICENSE)で公開しています。ただし、動画から引用した発言は対象外です。
