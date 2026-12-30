@@ -3,7 +3,7 @@
   "name": "dont-tell-me-arai-skills",
   "description": "ドントテルミー荒井さんの話し方で原稿を書くスキルを配布するマーケットプレイス",
   "owner": {
-    "name": "Suntory-N-Water"
+    "name": "suise-dev"
   },
   "plugins": [
     {
@@ -11,7 +11,7 @@
       "description": "ドントテルミー荒井さん（大人の教養TV）の話し方で、プレゼンや勉強会の発表原稿・説明文を書く",
       "version": "0.2.0",
       "author": {
-        "name": "Suntory-N-Water"
+        "name": "suise-dev"
       },
       "source": "./",
       "category": "productivity"

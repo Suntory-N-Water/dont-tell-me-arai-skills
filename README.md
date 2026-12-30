@@ -25,7 +25,7 @@ YouTubeチャンネル「大人の教養TV」のドントテルミー荒井さ�
 ## インストール
 
 ```sh
-claude plugin marketplace add Suntory-N-Water/dont-tell-me-arai-skills
+claude plugin marketplace add suise-dev/dont-tell-me-arai-skills
 claude plugin install dont-tell-me-arai-skills@dont-tell-me-arai-skills
 ```
 
@@ -39,7 +39,7 @@ claude plugin install dont-tell-me-arai-skills@dont-tell-me-arai-skills
 
 スキルには、話し方の例として動画内の発言を一部引用しています。発言の権利は、大人の教養TVなどの権利者にあります。引用元の動画は[sources.md](skills/arai-setsumei/assets/sources.md)にまとめています。
 
-大人の教養TVの運営者または荒井さん本人から削除や修正の依頼があった場合は、速やかに対応します。依頼は[GitHubのIssue](https://github.com/Suntory-N-Water/dont-tell-me-arai-skills/issues)で受け付けています。
+大人の教養TVの運営者または荒井さん本人から削除や修正の依頼があった場合は、速やかに対応します。依頼は[GitHubのIssue](https://github.com/suise-dev/dont-tell-me-arai-skills/issues)で受け付けています。
 
 ## ライセンス
 
